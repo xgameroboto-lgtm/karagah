@@ -1,0 +1,16 @@
+/* ===== کانال گیم ربوتو در تلگرام و بله ===== */
+const TG='https://t.me/GameRoboto1',BALE='https://ble.ir/gameroboto';
+/* لوگوی کانال */
+let roboN=0;const roboArt=()=>{const n=++roboN;return`<defs><clipPath id="rc${n}"><circle cx="380" cy="380" r="308"/></clipPath><clipPath id="rh${n}"><ellipse cx="378" cy="311" rx="281" ry="193"/></clipPath><clipPath id="rv${n}"><path d="M138 312C138 246 186 230 290 230H466C570 230 617 250 617 312C617 376 570 395 466 395H290C186 395 138 378 138 312Z"/></clipPath></defs><circle cx="380" cy="380" r="392" fill="#fff"/><circle cx="380" cy="380" r="374" fill="none" stroke="#ffe254" stroke-width="12"/><circle cx="380" cy="380" r="339" fill="none" stroke="#ffe254" stroke-width="23"/><circle cx="380" cy="380" r="308" fill="#ffe254"/><g clip-path="url(#rc${n})" stroke="#2b5592" stroke-width="11" stroke-linejoin="round"><path d="M256 484C206 520 158 566 128 640L190 720H570L632 640C602 566 550 520 500 484Z" fill="#62a4e0"/><path d="M268 490C236 540 216 610 212 720H548C544 610 522 540 488 490Z" fill="#abd0e4"/><path d="M470 490C500 545 520 620 524 720H548C544 610 522 540 488 490Z" fill="#94bfda" stroke="none"/><path d="M488 490C522 540 544 610 548 720" fill="none"/></g><ellipse cx="378" cy="311" rx="281" ry="193" fill="#62a4e0"/><g clip-path="url(#rh${n})"><path d="M470 118C600 170 640 270 618 350C596 430 540 470 440 510H680V118Z" fill="#5797d4"/></g><ellipse cx="378" cy="311" rx="281" ry="193" fill="none" stroke="#2b5592" stroke-width="11"/><path d="M138 312C138 246 186 230 290 230H466C570 230 617 250 617 312C617 376 570 395 466 395H290C186 395 138 378 138 312Z" fill="#abd0e4"/><g clip-path="url(#rv${n})"><path d="M560 230C616 270 616 350 560 395H630V230Z" fill="#9cc5de"/></g><path d="M138 312C138 246 186 230 290 230H466C570 230 617 250 617 312C617 376 570 395 466 395H290C186 395 138 378 138 312Z" fill="none" stroke="#2b5592" stroke-width="11"/><path class="tge" d="M234 330C234 277 313 277 313 330M442 330C442 277 521 277 521 330" fill="none" stroke="#2b5592" stroke-width="11" stroke-linecap="round"/>`};
+const robo=(c='')=>`<svg viewBox="-12 -12 784 784" class="robo ${c}" aria-hidden="true">${roboArt()}</svg>`;
+const chA=u=>`href="${u}" target="_blank" rel="noopener noreferrer"`;
+const plane='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11.500L22 3L18.500 20L12 15.500L8.800 18.800L8 13.500Z" fill="currentColor"/></svg>',bubble='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3H21V17H12L6 22V17H3Z" fill="currentColor"/></svg>';
+/* دو دکمهٔ کانال، همیشه کنار هم */
+const chBtns=()=>`<span class="chb"><a class="tgb" ${chA(TG)}>${plane}تلگرام</a><a class="tgb bl" ${chA(BALE)}>${bubble}بله</a></span>`;
+/* کارت دعوت: پایان مأموریت، ارسال مأموریت، آلبوم و پایگاه ربات */
+const TGT={
+  win:['مرحلهٔ بعد باز شد!','این گنج را پیدا کردی. حالا به کانال گیم ربوتو بیا. از کدام در وارد می‌شوی؟'],
+  send:['تا کارآگاه دنبال گنج می‌گردد...','به پایگاه ربات سر بزن: کانال گیم ربوتو در تلگرام و بله.'],
+  album:['ربات یک نفر کم دارد!','به کانال گیم ربوتو در تلگرام یا بله ملحق شو.'],
+  base:['به پایگاه ربات خوش آمدی!','کانال گیم ربوتو دو در دارد. یکی را انتخاب کن.']};
+const tgCard=k=>`<aside class="tgc">${robo()}<div><b>${TGT[k][0]}</b><p>${TGT[k][1]}</p>${chBtns()}</div></aside>`;

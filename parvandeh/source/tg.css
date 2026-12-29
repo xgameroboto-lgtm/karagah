@@ -1,0 +1,14 @@
+/* ===== کانال گیم ربوتو ===== */
+.robo{display:block}.tge{animation:tge 4s infinite}@keyframes tge{0%,94%{opacity:1}96%,98%{opacity:.1}}.tgl{animation:tgl 1.6s steps(2) infinite}@keyframes tgl{50%{opacity:.35}}
+.tgc{--n:8px;clip-path:polygon(0 var(--n),var(--n) var(--n),var(--n) 0,calc(100% - var(--n)) 0,calc(100% - var(--n)) var(--n),100% var(--n),100% calc(100% - var(--n)),calc(100% - var(--n)) calc(100% - var(--n)),calc(100% - var(--n)) 100%,var(--n) 100%,var(--n) calc(100% - var(--n)),0 calc(100% - var(--n)));background:#17324a;color:#fff}
+.tgc{display:flex;align-items:center;gap:22px;width:100%;max-width:620px;padding:20px 26px;text-align:start;position:relative;z-index:2}.tgc .robo{width:112px;flex:none}.tgc b{display:block;font-size:1.35rem;line-height:1.5;color:#ffc93c}.tgc p{margin:2px 0 12px;line-height:1.8}
+.tgb{display:inline-flex;align-items:center;min-height:48px;padding:6px 24px;background:#ffc93c;color:#12283a;font-weight:800;font-size:1.1rem;text-decoration:none;box-shadow:inset 0 -5px #d99a1e}.tgb:hover,.tgb:focus-visible{background:#ffdb78}.tgb:active{box-shadow:inset 0 3px #d99a1e}
+.tgc:hover .robo{transform:rotate(-5deg)}.robo{transition:transform .2s}
+.gfaq a{color:inherit;font-weight:800}
+@media(max-width:600px){.tgc{gap:12px;padding:18px 16px}.tgc .robo{width:80px}.tgc b{font-size:1.15rem}}
+/* ربات روی میز و در منو */
+.i-robo{--x:1%;--y:69%;--w:10.5%;--r:-4deg}.i-robo .lb{bottom:-40px}.i-robo>svg{filter:drop-shadow(5px 9px 0 #0005)}
+@media(max-width:820px){.i-robo{order:5;grid-column:4/6!important;padding-inline:14px;margin-bottom:44px}.i-key{grid-column:2/4!important}}
+/* دکمه‌های تلگرام و بله */
+.chb{display:flex;flex-wrap:wrap;gap:10px}.tgb{gap:8px;padding:6px 18px;background:#4db5ee;box-shadow:inset 0 -5px #2a86bd}.tgb:hover,.tgb:focus-visible{background:#79cbf7}.tgb:active{box-shadow:inset 0 3px #2a86bd}.tgb.bl{background:#4fd1a5;box-shadow:inset 0 -5px #2b9c78}.tgb.bl:hover,.tgb.bl:focus-visible{background:#7fe3c1}.tgb.bl:active{box-shadow:inset 0 3px #2b9c78}.tgb svg{width:22px;height:22px;flex:none}
+#dlg.base .tgc{max-width:none}#dlg.base .row{margin-top:14px}
