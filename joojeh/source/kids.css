@@ -47,3 +47,9 @@ body{user-select:none;-webkit-user-select:none}textarea{user-select:text;-webkit
 /* نام مجموعه و برچسب سن */
 .fam{display:block;font:400 clamp(17px,2.6vw,24px)/1.4 Lalezar,Vazir,sans-serif;color:var(--deep);margin-bottom:2px}
 .agel{display:table;margin:10px auto 0;padding:7px 18px;min-height:44px;border:3px solid var(--ink);border-radius:24px;background:#ffd23f;color:var(--ink);font-weight:800;font-size:16px;text-decoration:none}.agel u{margin-inline-start:8px;font-weight:600}
+
+/* راه سه‌قدمی والد */
+.road{list-style:none;display:flex;justify-content:center;gap:8px;margin:0;padding:0;width:min(100%,560px)}.road li{flex:1;position:relative;text-align:center;color:#fff;font-weight:800;font-size:15px;line-height:1.4}.road li+li::before{content:"";position:absolute;top:22px;inset-inline-end:calc(50% + 28px);width:calc(100% - 48px);border-top:6px dotted #fff}
+.road i{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 5px;border-radius:50%;border:4px solid var(--ink);background:#f3e3bd;color:var(--ink);font-style:normal;font-size:20px;box-shadow:0 5px 0 var(--ink)}.road svg{width:24px}.road b{display:inline-block;background:var(--deep);border-radius:10px;padding:1px 10px}.road .now i{background:var(--acc);color:#fff}.road .past i{background:#3f8f3a;color:#fff}
+.v-setup .road,.v-ready .road{max-width:420px}.v-setup .trail{margin:0}.stepn{margin:-10px 0 -8px;color:#fff;font-weight:800;text-shadow:0 0 5px var(--deep),0 0 2px var(--deep)}
+.v-setup .foot{position:sticky;bottom:0;z-index:4;width:100vw;justify-content:center;padding:12px 0 18px;margin:auto 0 0;background:linear-gradient(#0000,#0b4a63e6 45%)}
